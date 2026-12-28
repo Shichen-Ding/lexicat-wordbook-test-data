@@ -1,3 +1,4 @@
+-chan
 a bit
 a bit of
 a fair bit
@@ -72,6 +73,7 @@ antiseptic
 any
 anyway
 anywhere near
+APB
 aphonia
 apocalypse
 apolitical
@@ -215,6 +217,7 @@ boast
 bob
 bode ill
 boggle
+BOLO
 bolster
 bolt from the blue
 bombastic
@@ -247,6 +250,7 @@ broach
 brook
 brothel
 brunt
+BS
 bubbly
 buckle
 buckle down
@@ -817,6 +821,7 @@ gnash
 gnaw
 go about
 go anywhere near
+go get 'em
 go over
 go to waste
 go with the flow
@@ -1166,6 +1171,7 @@ lumber
 luminary
 lurch
 luster
+M.O.
 maelstrom
 magma
 magnanimous
@@ -1792,6 +1798,7 @@ sniffle
 snoop around
 snooty
 snuck
+so ... that
 so much as
 so-called
 soak

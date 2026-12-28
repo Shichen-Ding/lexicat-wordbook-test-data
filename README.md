@@ -1,14 +1,19 @@
 # Lexicat Wordbook QA dataset
 
-A fixed, privacy-filtered test snapshot for [Lexicat](https://github.com/Shichen-Ding/lexicat). It contains **2,235 distinct vocabulary words and phrases, 2,412 sense records and 2,536 synthetic sentence records**.
+**For forking and testing only.** This is a standalone, fixed snapshot of my real Lexicat Wordbook, shared to help contributors test on realistic data. It contains **2,242 distinct words and phrases, 2,420 sense records and 2,540 saved sentence records**. It does not sync with my private notebook.
 
-- `notebook.json`: a JSON Wordbook fixture based on the shape and scale of a real Wordbook. It keeps vocabulary, part-of-speech categories and approximate sense/sentence counts from a real-use snapshot. Definitions, saved sentences, sources and dates are synthetic test placeholders, not authentic dictionary content or personal reading history.
-- `words.txt`: alphabetical list of the actual vocabulary words and phrases for dictionary lookups and manual testing.
+- `notebook.json`: the real Wordbook snapshot, including saved definitions, sentences, source labels and dates.
+- `recent-lookups.json`: the current recent-lookup history snapshot.
+- `words.txt`: an alphabetical vocabulary list for manual dictionary tests.
 
 ## How to use
 
-Use the JSON file in a disposable Lexicat profile (back up existing Wordbook data before trying an import). Do not configure your personal GitHub sync to point at this shared repository. Use the word list to test real-world lookups against Lexicat's dictionary sources. Use the structured fixture for memory, scrolling, search, layout, source handling, and regression tests; do not evaluate linguistic correctness using the placeholder definitions.
+1. Fork this repository into your own GitHub account. Use a disposable Lexicat test profile or back up your existing Wordbook first.
+2. Test with your fork or import the notebook JSON as appropriate for your Lexicat version. Never point your real personal sync at this shared repository.
+3. Use the data for dictionary lookups, Wordbook scale and source handling, search, scrolling, performance, calendar/history, and other regression tests. Record the application version, OS, workload and reproduction steps.
 
-Record the application version, platform, fixture size, idle and active measurements, and exact steps. Report issues or propose changes in [Lexicat's Testing & Quality Assurance issue](https://github.com/Shichen-Ding/lexicat/issues/12) or the main application repository rather than in this dataset repository.
+The data reflects a real learner's collection and may contain imperfect definitions or examples; use dictionary sources for authoritative linguistic checks.
 
-This repository is a reference fixture, not an active contribution target. Pull requests to it will be closed without merging.
+## Contributions
+
+Please do **not** submit PRs to this dataset repository. All incoming and reopened pull requests are automatically closed without merging. If you want to modify the test data, use your own fork. Report issues and make app changes in the [Lexicat main repository](https://github.com/Shichen-Ding/lexicat), especially the [Testing & Quality Assurance issue](https://github.com/Shichen-Ding/lexicat/issues/12).
